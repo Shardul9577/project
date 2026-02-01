@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build / cache
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# Env and logs
+.env
+.env.*
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
